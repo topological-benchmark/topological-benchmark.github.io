@@ -1,0 +1,188 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Toplogical Benchmarking</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <!-- Place favicon.ico in the root directory -->
+
+    </head>
+    <body>
+
+
+        <header class="site-header">
+            <a class="site-name" href="#">Topological Benchmarking</a>
+            <nav>
+                <a href="#benchmarkingdataset">Benchmarking Dataset</a>
+                <a href="#goals">Goals</a>
+                <a href="#otherdatasets">Other Datasets</a>
+                <a href="#feedback">Feedback</a>
+                <a href="#background">Background</a>
+            </nav>
+        </header>
+
+        
+        <main class="container">
+            
+            <h1> Topological Benchmarking </h1>
+            <section id="intro">
+                <p>
+                    To the best of our knowledge, there is currently no widely accepted suite for comparing topological methods by task, data type,
+                    accuracy, runtime, and robustness. We propose the following <a href="#benchmarkingdataset">benchmarking dataset</a>.
+                </p>
+
+                <p>
+                    This is a work in progress and we would value feedback from the community. For more information, see the <a href="#feedback">Feedback</a> section. 
+                </p>
+            </section>
+
+
+            
+            <section id="benchmarkingdataset">
+                <h2>Benchmarking Dataset </h2>
+                <p>
+                    The first benchmarking set is a synthetic point cloud consisting of samples of various shapes and intended predicting homology. It can be found here: <a href="https://github.com/topological-benchmark/topological-benchmark">https://github.com/topological-benchmark/topological-benchmark</a>.
+                </p>
+            </section>
+
+
+            <section id="goals">
+                <h2>Goals </h2>
+                <p>
+                    We want to create synthetic datasets and identify real ones where we can quantify the value added by topological methods. 
+                </p>
+                <p>
+                    The datasets should:
+                    <ul>
+                        <li> Help provide clear measure of performance, </li>
+                        <li> Contain enough data points, </li>
+                        <li> Be such that topology is necessary to solve the task, </li>
+                        <li> Be scalable. </li>
+                    </ul>
+                </p>
+            </section>
+
+
+
+            <section id="otherdatasets">
+                <h2>Other datasets </h2>
+                <p>
+                    Here is a list of datasets that might serve as an inspiration for the future iterations of this project.
+                </p>
+                <div class="table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Dataset / Project Name</th>
+                                <th scope="col">Link</th>
+                                <th scope="col">Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row"></th>
+                                <td></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Orbit 5k</th>
+                                <td><a href="https://jmlr.org/papers/volume18/16-337/16-337.pdf">https://jmlr.org/papers/volume18/16-337/16-337.pdf</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">TUDatasets</th>
+                                <td><a href="https://chrsmrrs.github.io/datasets/">https://chrsmrrs.github.io/datasets/</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">SciVisAgentBench</th>
+                                <td><a href="https://arxiv.org/pdf/2603.29139">https://arxiv.org/pdf/2603.29139</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Immunocells tumors</th>
+                                <td><a href="https://www.pnas.org/doi/epdf/10.1073/pnas.2102166118">https://www.pnas.org/doi/epdf/10.1073/pnas.2102166118</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">A Survey of Vectorization Methods in
+                                    Topological Data Analysis</th>
+                                <td><a href="https://people.maths.ox.ac.uk/nanda/source/persfeat_X.pdf">https://people.maths.ox.ac.uk/nanda/source/persfeat_X.pdf</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">scikit TDA</th>
+                                <td><a href="https://github.com/digital-synthesis-lab/2025-dm2-data">https://github.com/digital-synthesis-lab/2025-dm2-data</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">MANTRA</th>
+                                <td><a href="https://github.com/aidos-lab/MANTRA">https://github.com/aidos-lab/MANTRA</a></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">ModelNet10</th>
+                                <td></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Cosmology?</th>
+                                <td></td>
+                                <td></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Amorphous data?</th>
+                                <td></td>
+                                <td></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+            </section>
+
+        
+            <section id="feedback">
+                <h2>Feedback </h2>
+                <p>
+                    If you have any comments or suggestions, please raise an issue in the project <a href="https://github.com/topological-benchmark/topological-benchmark">GitHub repository</a> or get in touch with us.
+                </p>
+                <p>
+                    In particular, we would be very curious to know:
+                    <ul>
+                        <li> Do you have a dataset (idea) that would better fit our goals? </li>
+                        <li> Do you think different goals would better serve the community? </li>
+                    </ul>
+                </p>
+            </section>
+
+
+
+            <section id="background">
+                <h2>Background </h2>
+                <p>
+                    Pitched by Michael Kerber and Florian Russold at the <a href="https://workshop.topology.rocks/">Workshop on Topological Deep Learning</a> and created by them together with Mathieu Carrière, Jingyi Li, David Loiseaux, Richard von Moos, Johannes Schmidt, and Ana Žegarac.
+                </p>
+            </section>
+            
+
+        </main>
+        
+    </body>
+</html>
