@@ -1,6 +1,7 @@
 :root {
   --link-color: #2f80c9;
   --link-hover-color: #1f5f99;
+  --sticky-header-height: 20px;
 }
 
 
@@ -18,20 +19,19 @@
 
 
 
-
-
 /* HEADER & NAV */
 
 .site-header {
   position: sticky;
   top: 0;
+  z-index: 1000;
+
   background: white;
   border-bottom: 1px solid #ddd;
 
   display: flex;
   justify-content: space-between;
   align-items: stretch;
-
 }
 
 .site-name {
@@ -39,6 +39,7 @@
   text-decoration: none;
   font-weight: bold;
   padding: 12px 20px;
+
   display: flex;
   align-items: center;
 }
@@ -52,6 +53,9 @@ nav a {
   text-decoration: none;
   padding: 12px 20px;
   border-left: 1px solid #ddd;
+
+  display: flex;
+  align-items: center;
 }
 
 nav a:hover {
@@ -62,8 +66,23 @@ nav a:last-child {
   border-right: 1px solid #ddd;
 }
 
+/* MOBILE */
 
+@media (max-width: 700px) {
+  .site-header {
+    justify-content: center;
+  }
 
+  .site-name {
+    text-align: center;
+    justify-content: center;
+    padding: 14px 16px;
+  }
+
+  nav {
+    display: none;
+  }
+}
 
 
 
@@ -85,6 +104,12 @@ h2 {
   scroll-margin-top: 70px;
 }
 
+
+/* for highlighting headings when the user clicks things in nav */
+section[id] {
+  scroll-margin-top: calc(var(--sticky-header-height) + 1rem);
+}
+
 section:target h2 {
   animation: highlight-heading 1.5s ease;
 }
@@ -98,6 +123,8 @@ section:target h2 {
     background: transparent;
   }
 }
+
+
 
 h1,
 h2,
@@ -118,6 +145,11 @@ a {
 a:hover {
   color: var(--link-hover-color);
 }
+
+
+
+
+
 
 
 /* TABLE */
@@ -153,6 +185,15 @@ a:hover {
     transition: background-color 0.15s ease;
 }
 
+.table-scroll tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
 .table-scroll tbody tr:hover {
     background-color: #f2f2f2;
+}
+
+.table-scroll thead th {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5rem;
 }
